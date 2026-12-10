@@ -1,0 +1,25 @@
+[project]
+name = "05-vector-store"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aditya", email = "adityau5090@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.2",
+    "langchain-openai>=1.8.8",
+]
+
+[project.scripts]
+05-vector-store = "_05_vector_store:main"
+
+[tool.uv.build-backend]
+module-name = "_05_vector_store"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

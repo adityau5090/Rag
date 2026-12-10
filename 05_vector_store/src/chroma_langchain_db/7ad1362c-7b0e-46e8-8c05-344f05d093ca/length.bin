@@ -1,0 +1,7 @@
+efault_tenant');
+
+INSERT OR REPLACE INTO collections_tmp (id, name, topic, dimension, database_id)
+    SELECT id, name, topic, dimension, '00000000-0000-0000-0000-000000000000' FROM collections;
+DROP TABLE collections;
+ALTER TABLE collections_tmp RENAME TO collections;
+048867ce8fcdefe4023c7110e4433591ÅWyMsysdb00003-collection-dimension.sqlite.sqlALTER TABLE collections ADD COLUMN dimension I
