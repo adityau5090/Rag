@@ -1,0 +1,27 @@
+[project]
+name = "07-advance-retriever"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aditya", email = "adityau5090@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.7.1",
+    "langchain-classic>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.11",
+    "numpy>=2.5.5",
+]
+
+[project.scripts]
+07-advance-retriever = "_07_advance_retriever:main"
+
+[tool.uv.build-backend]
+module-name = "_07_advance_retriever"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
